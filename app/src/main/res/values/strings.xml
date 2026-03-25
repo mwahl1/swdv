@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Rate My App</string>
+    <string name="dev_name">Marshal</string>
+    <string name="rate_app">Rate %s\'s App</string>
+    <string name="one_star">1 Star</string>
+    <string name="two_stars">2 Stars</string>
+    <string name="three_stars">3 Stars</string>
+    <string name="four_stars">4 Stars</string>
+    <string name="five_stars">5 Stars!</string>
+</resources>

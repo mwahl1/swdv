@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Salary Estimator</string>
+    <string name="base_salary_label">Base Salary</string>
+    <string name="annual_sales_label">Annual Sales</string>
+    <string name="sales_commission_label">Sales Commission</string>
+    <string name="show_as_monthly_label">Show As Monthly Salary</string>
+    <string name="estimated_salary_label">Estimated Salary: %s</string>
+</resources>

@@ -1,0 +1,25 @@
+# Claude Code
+.claude/
+
+# Build artifacts
+*.iml
+.gradle/
+/local.properties
+/build/
+**/build/
+
+# IDE
+.idea/
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Android
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Zip archives
+*.zip
